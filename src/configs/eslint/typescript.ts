@@ -15,6 +15,13 @@ export default {
                 after: false
             }
         ],
+        "@stylistic/arrow-spacing": [
+            "error",
+            {
+                before: true,
+                after: true
+            }
+        ],
         "@typescript-eslint/no-inferrable-types": "error",
         "@typescript-eslint/no-unused-vars": [
             "error",
