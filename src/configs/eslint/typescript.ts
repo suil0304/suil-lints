@@ -30,6 +30,12 @@ export default {
                 argsIgnorePattern: "^_"
             }
         ],
+        "@typescript-eslint/no-explicit-any": [
+            "error",
+            {
+                ignoreRestArgs: true
+            }
+        ],
         "@typescript-eslint/naming-convention": [
             "warn",
             {
