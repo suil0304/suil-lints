@@ -15,12 +15,25 @@ export default {
                 after: false
             }
         ],
+        "@stylistic/arrow-spacing": [
+            "error",
+            {
+                before: true,
+                after: true
+            }
+        ],
         "@typescript-eslint/no-inferrable-types": "error",
         "@typescript-eslint/no-unused-vars": [
             "error",
             {
                 args: "all",
                 argsIgnorePattern: "^_"
+            }
+        ],
+        "@typescript-eslint/no-explicit-any": [
+            "error",
+            {
+                ignoreRestArgs: true
             }
         ],
         "@typescript-eslint/naming-convention": [
